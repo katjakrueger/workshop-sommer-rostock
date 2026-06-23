@@ -74,6 +74,16 @@
           #e8834a 100%);
     }
 
+    /* lighthouse */
+    .lighthouse {
+      position: absolute;
+      bottom: 110px;
+      left: 8%;
+      width: 90px;
+      opacity: 0.92;
+      filter: drop-shadow(0 4px 16px rgba(0,0,0,0.3));
+    }
+
     /* animated waves */
     .waves {
       position: absolute;
@@ -341,6 +351,41 @@
 <!-- HERO -->
 <section class="hero">
   <div class="sun"></div>
+
+  <!-- Leuchtturm -->
+  <svg class="lighthouse" viewBox="0 0 120 280" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <!-- Lichtstrahl -->
+    <polygon points="60,60 0,180 -40,160" fill="rgba(255,229,102,0.18)" />
+    <polygon points="60,60 120,180 160,155" fill="rgba(255,229,102,0.13)" />
+    <!-- Turm -->
+    <polygon points="42,260 78,260 72,80 48,80" fill="#c8d8e8"/>
+    <polygon points="42,260 78,260 72,80 48,80" fill="url(#ltgrad)"/>
+    <defs>
+      <linearGradient id="ltgrad" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="rgba(0,0,0,0.25)"/>
+        <stop offset="60%" stop-color="rgba(255,255,255,0.08)"/>
+        <stop offset="100%" stop-color="rgba(0,0,0,0.15)"/>
+      </linearGradient>
+    </defs>
+    <!-- Rote Streifen -->
+    <polygon points="44,200 76,200 75,175 45,175" fill="rgba(200,60,60,0.75)"/>
+    <polygon points="46,145 74,145 73,120 47,120" fill="rgba(200,60,60,0.75)"/>
+    <!-- Laterne -->
+    <rect x="38" y="60" width="44" height="22" rx="3" fill="#1a3a55"/>
+    <rect x="41" y="63" width="38" height="16" rx="2" fill="rgba(255,229,102,0.9)"/>
+    <!-- Dach -->
+    <polygon points="36,60 84,60 78,48 42,48" fill="#1a3a55"/>
+    <rect x="55" y="42" width="10" height="8" fill="#1a3a55"/>
+    <circle cx="60" cy="40" r="4" fill="#e8834a"/>
+    <!-- Galerie -->
+    <rect x="34" y="78" width="52" height="5" rx="2" fill="#1a3a55"/>
+    <!-- Basis -->
+    <rect x="36" y="258" width="48" height="8" rx="3" fill="#1a3a55"/>
+    <!-- Lichtblink -->
+    <circle cx="60" cy="71" r="6" fill="rgba(255,229,102,0.95)">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+  </svg>
 
   <span class="hero-badge">🌊 Sommer 2026 · Ostseeküste</span>
   <h1>Erlebe den<br><span>Sommer in Rostock</span></h1>
